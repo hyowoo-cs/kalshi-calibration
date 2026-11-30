@@ -1,5 +1,7 @@
 # Are Prediction Markets Calibrated? Evidence from Kalshi Weather Markets
 
+[![CI](https://github.com/hyowoo-cs/kalshi-calibration/actions/workflows/ci.yml/badge.svg)](https://github.com/hyowoo-cs/kalshi-calibration/actions/workflows/ci.yml)
+
 When a Kalshi contract trades at 30¢, does the event actually happen about 30% of the time?
 This project pulls every settled **daily high-temperature** market for four U.S. cities from Kalshi's public API, reads the market-implied probability at fixed times before close, and measures **calibration**, **forecast accuracy (Brier score)**, and **pricing biases**.
 
