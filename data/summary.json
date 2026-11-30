@@ -1,0 +1,64 @@
+{
+  "markets": 1632,
+  "events": 272,
+  "series": [
+    "KXHIGHAUS",
+    "KXHIGHCHI",
+    "KXHIGHMIA",
+    "KXHIGHNY"
+  ],
+  "first_close": "2026-09-23T05:00:00Z",
+  "last_close": "2026-11-29T07:00:00Z",
+  "yes_rate": 0.167,
+  "horizons": {
+    "24h": {
+      "n": 1632,
+      "brier": 0.0854,
+      "brier_base_rate": 0.1389,
+      "skill": 0.385,
+      "low_prob_bucket": {
+        "n": 936,
+        "mean_price": 0.024,
+        "yes_rate": 0.014
+      }
+    },
+    "12h": {
+      "n": 1629,
+      "brier": 0.0604,
+      "brier_base_rate": 0.1383,
+      "skill": 0.563,
+      "low_prob_bucket": {
+        "n": 1125,
+        "mean_price": 0.014,
+        "yes_rate": 0.008
+      }
+    },
+    "6h": {
+      "n": 1630,
+      "brier": 0.0029,
+      "brier_base_rate": 0.1386,
+      "skill": 0.979,
+      "low_prob_bucket": {
+        "n": 1356,
+        "mean_price": 0.005,
+        "yes_rate": 0.001
+      }
+    },
+    "1h": {
+      "n": 1632,
+      "brier": 0.0014,
+      "brier_base_rate": 0.1389,
+      "skill": 0.99,
+      "low_prob_bucket": {
+        "n": 1358,
+        "mean_price": 0.005,
+        "yes_rate": 0.001
+      }
+    }
+  },
+  "event_price_sum_12h": {
+    "events": 269,
+    "median": 1.02,
+    "mean": 1.017
+  }
+}
